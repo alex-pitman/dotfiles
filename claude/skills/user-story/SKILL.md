@@ -45,7 +45,7 @@ Scenario: [scenario name]
   Then [expected outcome]
 ```
 
-**For the title:** Use the format `[verb] [object]` — e.g., "Add payment retry logic to checkout flow", "Update user profile endpoint to support avatar uploads". Keep it under 80 characters.
+**For the title:** Use the format `[repository-name] [verb] [object]` — e.g., "\[checkout-mfe\] Add payment retry logic to checkout flow", "\[profile-service\] Update user profile endpoint to support avatar uploads". Keep it under 80 characters.
 
 **Drafting tips:**
 - The Summary must only state what the user has actually told you or what is directly evident from the code. Do not infer or embellish the business impact — if you don't know the "why," state the change without speculating.
