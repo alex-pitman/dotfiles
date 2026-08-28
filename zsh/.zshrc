@@ -17,6 +17,8 @@ alias c="clear"
 alias e="exit"
 alias ld="lazydocker"
 alias lg="lazygit"
+alias idea='open -a "IntelliJ IDEA" .'
+alias goland='open -a "Goland" .'
 
 source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
@@ -46,6 +48,7 @@ ghs() {
 alias repush="git commit --amend --no-edit && git push origin HEAD --force-with-lease"
 gwt() {
   git worktree add -b $1 ../$1
+  cd ../$1
 }
 
 # nvm setup
