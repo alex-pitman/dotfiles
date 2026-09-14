@@ -3,6 +3,7 @@
 * Attach to a session by name: `tmux attach -t <session name`
 * List sessions: `tmux ls`
 * Kill a session: `tmux kill-session -t <session name>`
+* Detach from a session: `<prefix>d`
 
 #### Window (tabs) control:
 * Create window: `<prefix>c`
