@@ -29,5 +29,6 @@ return {
     vim.keymap.set("n", "<leader>sh", builtin.help_tags, { desc = "[S]search [H]help" })
     vim.keymap.set("n", "<leader>sk", builtin.keymaps, { desc = "[S]search in [K]eymaps" })
     vim.keymap.set("n", "<leader>sb", builtin.buffers, { desc = "[S]search in open [B]uffers" })
+    vim.keymap.set("n", "<leader>sc", builtin.git_status, { desc = "[S]search git [C]hanges" })
   end,
 }
