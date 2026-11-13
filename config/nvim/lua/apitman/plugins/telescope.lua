@@ -30,5 +30,6 @@ return {
     vim.keymap.set("n", "<leader>sk", builtin.keymaps, { desc = "[S]search in [K]eymaps" })
     vim.keymap.set("n", "<leader>sb", builtin.buffers, { desc = "[S]search in open [B]uffers" })
     vim.keymap.set("n", "<leader>sc", builtin.git_status, { desc = "[S]search git [C]hanges" })
+    vim.keymap.set("n", "<leader>ss", builtin.lsp_document_symbols, { desc = "[Search] document [Symbols]" })
   end,
 }
