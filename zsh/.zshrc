@@ -47,7 +47,7 @@ ghs() {
 }
 alias repush="git commit --amend --no-edit && git push origin HEAD --force-with-lease"
 gwt() {
-  git worktree add -b $1 ../$1
+  git worktree add -b $1 ../$1 main
   cd ../$1
 }
 
